@@ -1,5 +1,7 @@
 # StressForge
 
+**Polski** | [English](README.en.md)
+
 Aplikacja na komputer (Rust) do sprawdzania, ile wytrzyma model 3D, zanim pęknie.
 
 ## Zrzuty ekranu
@@ -51,7 +53,7 @@ Gotowy program po kompilacji: `target/release/stressforge`.
 
 Materiały: ponad 30 pozycji (PLA, PETG, ABS, ASA, PC, nylony, wersje z włóknem węglowym, TPU, PEEK, żywice,
 aluminium, stale, mosiądz, tytan, drewno, MDF) oraz „Własny materiał” z dowolnymi parametrami.
-Dla wydruków FDM można ustawić **kierunek warstw** i siłę połączenia między warstwami – wydruk rozciągany
+Dla wydruków FDM można ustawić **kierunek warstw** i siłę połączenia między warstwami - wydruk rozciągany
 w poprzek warstw pęka wcześniej i wzdłuż warstwy (rozwarstwienie).
 
 „Zapisz raport” zapisuje podsumowanie testu do pliku tekstowego.
@@ -64,7 +66,7 @@ Sterowanie widokiem: LPM obraca, PPM/ŚPM przesuwa, kółko przybliża, Esc anul
   dzięki czemu dobrze liczą zginanie).
 - Kontakt (położenie na podłodze, opieranie o ścianę, części położone na sobie) działa tylko na docisk.
 - Solver: gradienty sprzężone z prekondycjonerem multigrid.
-- Kryterium pęknięcia: naprężenie zredukowane Hubera–Misesa ≥ wytrzymałość materiału; przy włączonych
+- Kryterium pęknięcia: naprężenie zredukowane Hubera-Misesa ≥ wytrzymałość materiału; przy włączonych
   warstwach także rozciąganie w poprzek warstw ≥ wytrzymałość między warstwami.
 
 Wynik to szacunek inżynierski (liniowa sprężystość). Jeśli nie ustawisz warstw wydruku, przyjmij zapas około ×2.
